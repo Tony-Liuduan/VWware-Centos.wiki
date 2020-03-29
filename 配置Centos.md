@@ -24,7 +24,34 @@ pm2 -v
 ```
 
 
+## [安装Nginx](http://nginx.org/en/linux_packages.html#RHEL-CentOS)
+```sh
+sudo yum install yum-utils
+```
+
+
 ## 安装netstat命令
 ```sh
 yum -y install net-tools
+```
+```vi
+[nginx-stable]
+name=nginx stable repo
+baseurl=http://nginx.org/packages/centos/$releasever/$basearch/
+gpgcheck=1
+enabled=1
+gpgkey=https://nginx.org/keys/nginx_signing.key
+module_hotfixes=true
+
+[nginx-mainline]
+name=nginx mainline repo
+baseurl=http://nginx.org/packages/mainline/centos/$releasever/$basearch/
+gpgcheck=1
+enabled=0
+gpgkey=https://nginx.org/keys/nginx_signing.key
+module_hotfixes=true
+```
+```sh
+sudo yum-config-manager --enable nginx-mainline
+sudo yum install nginx
 ```
