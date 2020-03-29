@@ -1,4 +1,4 @@
-1. [安装node环境](https://github.com/nodesource/distributions)
+## [安装node环境](https://github.com/nodesource/distributions)
 ```sh 
 # 添加官⽅方的yum源
 # As root
