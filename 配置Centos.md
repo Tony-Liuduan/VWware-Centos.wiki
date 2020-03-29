@@ -51,6 +51,7 @@ module_hotfixes=true
 ```sh
 sudo yum-config-manager --enable nginx-mainline
 sudo yum install nginx
+nginx -v
 ```
 
 
