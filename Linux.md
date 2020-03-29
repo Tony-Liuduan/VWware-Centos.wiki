@@ -71,7 +71,7 @@ x-执行权限1
 | 10 | shutdown -h now | 关机 |
 | 11 | find . -name "*.[abc]" | 将目前目录及其子目录下所有延伸档名是 c 的文件列出来<br>* 匹配任意内容<br>? 匹配任意⼀一个字符<br>[] 匹配任意⼀一个中括号内的字符|
 | 12 | find . -size +100k | 查找大于100k文件，-小于，+大于，无符号等于 |
-| 13 | locate xxx | 搜索文件名命令，在后台数据库中按⽂文件名搜索<br>如果没有命令`yum install mlocate` and `updatedb`立刻更更新数据库<locate 比find快，搜索的是数据库不是目录> | 
+| 13 | locate xxx | 搜索文件名命令，在后台数据库中按⽂文件名搜索<br>如果没有命令`yum install mlocate`<br>`updatedb`立刻更更新数据库<locate 比find快，搜索的是数据库不是目录> | 
 | 14 | grep --color -C 10 "s" kerberos.exp | 在⽂文件当中匹配符合条件的字符串 |
 | 15 | whereis node | 搜索命令所在路路径以及帮助⽂文档所在位置 |
 | 16 | which nginx | 在PATH变量指定的路径中，搜索某个系统命令的位置 |
@@ -94,6 +94,23 @@ systemctl start|stop|status 服务名
 ```
 
 
-
-
+## scp上传下载
+1. 本地启动sshd服务
+```sh
+sudo /usr/sbin/sshd
+#如果报错执行下面这行命令
+sudo /usr/bin/ssh-keygen -A
+sudo /usr/sbin/sshd
+# 检查sshd进程
+ps -rf | grep ssh
+```
+2. 登录远程服务器
+3. cd到文件夹路径
+4. 执行下面命令
+```sh
+#下载-在虚拟机上操作
+scp -r 下载虚拟机文件名 本地登录用户名@本地ip:~/Desktop
+#上传-在虚拟机上操作
+scp -r 本地登录用户名@本地ip:上传文件pwd路径 虚拟机存放路径
+```
 
