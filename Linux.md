@@ -63,7 +63,7 @@ x-执行权限1
 | 2 | q | 退出命令 |
 | 3 | cmd c | 强制退出 |
 | 4 | ln -s a.js a | 创建软链接，类似快捷方式 |
-| 5 | netstat -anp \| grep 端口 | 查看端口占用情况 |
+| 5 | netstat -anp \| grep 端口 | 查看端口占用情况<br>lsof -i:8080 |
 | 6 | ps aux \| grep node | 查看进程pid |
 | 7 | kill pid | 杀进程pid |
 | 8 | copy -a source target | 复制 | 
