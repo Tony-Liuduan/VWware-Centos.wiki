@@ -1,5 +1,4 @@
-Welcome to the VWware-Centos wiki!
-# VWware && Centos 配置
+Welcome to the VWware-Centos wiki! 
 
 ## [下载VWware](https://my.vmware.com/cn/web/vmware/info/slug/desktop_end_user_computing/vmware_fusion/11_0)
 
@@ -95,7 +94,7 @@ cd /var/log
 ```sh
 cd /usr/bin
 ```
-13. 远程登录虚拟机
+13. **远程登录虚拟机**
 ```sh
 ssh root@虚拟机ip
 ```
