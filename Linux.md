@@ -68,7 +68,11 @@ x-执行权限1
 | 7 | kill pid | 杀进程pid |
 | 8 | copy -a source target | 复制 | 
 | 9 | mv source target | 复制 | 
-| 10 | locate | ？？|
+| 10 | shutdown -h now | 关机 |
+| 11 | locate | locate xxx | 搜索文件名命令，在后台数据库中按⽂文件名搜索，速度⽐比较快，如果没有命令`yum install mlocate`， `updatedb`立刻更更新数据库 | 
+| 12 | whereis node | 搜索命令所在路路径以及帮助⽂文档所在位置 |
+| 13 |||
+
 
 ## Lunix管理服务
 ```sh
