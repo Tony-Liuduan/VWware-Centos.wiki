@@ -57,6 +57,7 @@ cd nginx/
 ip addr
 ```
 9. **网络配置固定ip**
+> 目前按照下面的配置没有折腾好，暂且不配置固定ip仅仅设定 ONBOOT=yes BOOTPROTO=dhcp，然后重启init 6，ok，ping 58.com，能run
 ```sh
 cd /etc/sysconfig/network-scripts/
 pwd
