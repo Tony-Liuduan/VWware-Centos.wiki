@@ -27,6 +27,9 @@ pm2 -v
 ## [安装Nginx](http://nginx.org/en/linux_packages.html#RHEL-CentOS)
 ```sh
 sudo yum install yum-utils
+cd /etc/yum.repos.d
+touch nginx.repo
+vi nginx.repo
 ```
 ```vi
 [nginx-stable]
