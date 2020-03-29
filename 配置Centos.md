@@ -22,3 +22,9 @@ yum remove -y git
 npm install -g  pm2
 pm2 -v
 ```
+
+
+## 安装netstat命令
+```sh
+yum -y install net-tools
+```
