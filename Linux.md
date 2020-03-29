@@ -69,9 +69,23 @@ x-执行权限1
 | 8 | copy -a source target | 复制 | 
 | 9 | mv source target | 复制 | 
 | 10 | shutdown -h now | 关机 |
-| 11 | locate xxx | 搜索文件名命令，在后台数据库中按⽂文件名搜索，速度⽐比较快，<br>如果没有命令`yum install mlocate`， `updatedb`立刻更更新数据库 | 
-| 12 | whereis node | 搜索命令所在路路径以及帮助⽂文档所在位置 |
-| 13 |||
+| 11 | find . -name "*.[abc]" | 将目前目录及其子目录下所有延伸档名是 c 的文件列出来<br>* 匹配任意内容<br>? 匹配任意⼀一个字符<br>[] 匹配任意⼀一个中括号内的字符|
+| 12 | find . -size +100k | 查找大于100k文件，-小于，+大于，无符号等于 |
+| 13 | locate xxx | 搜索文件名命令，在后台数据库中按⽂文件名搜索<br>如果没有命令`yum install mlocate` and `updatedb`立刻更更新数据库<locate 比find快，搜索的是数据库不是目录> | 
+| 14 | grep --color -C 10 "s" kerberos.exp | 在⽂文件当中匹配符合条件的字符串 |
+| 15 | whereis node | 搜索命令所在路路径以及帮助⽂文档所在位置 |
+| 16 | which nginx | 在PATH变量指定的路径中，搜索某个系统命令的位置 |
+| 17 | zip -r book.zip book | 压缩 |
+| 18 | unzip book.zip | 解压 | 
+| 19 | tar –czvf a.tar.gz *.jpg | 将⽬目录⾥里里所有jpg⽂文件打包后<br>并且将其⽤用gzip压缩 | 
+| 20 | tar –xzvf a.tar.gz | 解压 | 
+| 21 | logout | 登出 | 
+| 22 | w | 查看登录用户信息 | 
+| 23 | last | 查看当前登录记录列表 | 
+
+ 
+
+
 
 
 ## Lunix管理服务
