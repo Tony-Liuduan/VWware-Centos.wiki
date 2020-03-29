@@ -8,3 +8,17 @@ yum install -y nodejs
 # 查看安装的版本
 node -v
 ```
+
+## 安装git
+```sh
+yum install -y git
+git --version
+yum upgrade -y git
+yum remove -y git
+```
+
+## 安装pm2
+```sh
+npm install -g  pm2
+pm2 -v
+```
