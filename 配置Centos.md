@@ -28,12 +28,6 @@ pm2 -v
 ```sh
 sudo yum install yum-utils
 ```
-
-
-## 安装netstat命令
-```sh
-yum -y install net-tools
-```
 ```vi
 [nginx-stable]
 name=nginx stable repo
@@ -54,4 +48,11 @@ module_hotfixes=true
 ```sh
 sudo yum-config-manager --enable nginx-mainline
 sudo yum install nginx
+```
+
+
+
+## 安装netstat命令
+```sh
+yum -y install net-tools
 ```
