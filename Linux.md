@@ -114,3 +114,34 @@ scp -r 下载虚拟机文件名 本地登录用户名@本地ip:~/Desktop
 scp -r 本地登录用户名@本地ip:上传文件pwd路径 虚拟机存放路径
 ```
 
+
+
+## 查看硬盘占用
+* df -lh
+### 查看文件夹占用磁盘空间
+* du --max-depth=1 -h
+### 查看文件大小
+* ls -lht
+
+
+
+## 网络请求
+
+### wget
+> 只支持get请求
+```sh
+yum install weget
+# 下载文件到当前目录，-c 可以支持断点续传
+wget -c httpaddress
+```
+
+### [curl](http://www.ruanyifeng.com/blog/2019/09/curl-reference.html)
+> curl可以支持get post模拟请求
+```sh
+# 发送 get 请求
+curl https://www.example.com
+# 发送 post 请求
+$ curl -d'login=emma＆password=123'-X POST https://google.com/login
+# -o 表示output下载
+curl httpaddress -o filename
+```
