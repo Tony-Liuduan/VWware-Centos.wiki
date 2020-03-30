@@ -141,7 +141,7 @@ wget -c httpaddress
 # 发送 get 请求
 curl https://www.example.com
 # 发送 post 请求
-$ curl -d'login=emma＆password=123'-X POST https://google.com/login
+curl -d'login=emma＆password=123'-X POST https://google.com/login
 # -o 表示output下载
 curl httpaddress -o filename
 ```
